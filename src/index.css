@@ -1,0 +1,299 @@
+/* ─── Global Reset ─────────────────────────────────── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ─── Backgrounds Per Page ─────────────────────────── */
+body {
+  color: #333;
+  min-height: 100vh;
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+
+
+/* ─── Navbar ───────────────────────────────────────── */
+nav.navbar {
+  background: rgba(74, 144, 226, 0.95);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  color:"white";
+}
+
+.nav-links a,
+.nav-links button {
+  color: white;
+  text-decoration: none;
+  
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* ─── Container ───────────────────────────────────── */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: 12px;
+  padding: 2rem;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  height: fit-content;
+}
+
+/* ─── Titles ─────────────────────────────────────── */
+h1.title,
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #4a90e2;
+}
+
+/* ─── Form ───────────────────────────────────────── */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+input,
+select,
+button {
+  font-size: 1rem;
+  padding: 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+input,
+select {
+  width: 100%;
+  outline-color: #4a90e2;
+}
+
+button {
+  width: 100%;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #357ab7;
+}
+
+/* ─── Chart Container ────────────────────────────── */
+.chart-container {
+  margin: 2rem auto;
+  padding: 1.5rem;
+  max-width: 800px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* ─── Table Styles ───────────────────────────────── */
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.history-table th,
+.history-table td {
+  padding: 0.9rem;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.history-table th {
+  background: #4a90e2;
+  color: white;
+}
+
+.history-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+/* ─── Auth Page ──────────────────────────────────── */
+.auth-container {
+  max-width: 420px;
+  margin: 4rem auto;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* ─── Responsive ────────────────────────────────── */
+@media (max-width: 768px) {
+  nav.navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .nav-links a,
+  .nav-links button {
+    padding: 0.5rem 0;
+  }
+
+  .container,
+  .auth-container {
+    margin: 1rem;
+    padding: 1.2rem;
+  }
+}
+.page.history {
+  min-height: 100vh;
+  
+  background-size: cover;
+  background-position: center;
+  padding: 40px 20px;
+  color: #fff;
+}
+
+.page.history .container {
+   /* semi-transparent dark overlay */
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 1000px;
+  margin: 0 auto;
+  
+}
+/* Auth Page Background */
+.page.auth {
+  display: flex;
+ justify-content: center;   
+  align-items: flex-start; 
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4a90e2, #50c9c3);
+  padding: 4rem 2rem;
+}
+
+/* Card Format */
+.auth-card {
+  max-width: 400px;
+  width: 100%;
+  max-height: 900px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 1.5rem;
+  color: #4a90e2;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.auth-card input {
+  padding: 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline-color: #4a90e2;
+}
+
+.auth-card button {
+  padding: 0.9rem;
+  background: #4a90e2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease;
+}
+
+.auth-card button:hover {
+  background: #357ab7;
+}
+
+.auth-switch {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.auth-switch a {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: bold;
+}
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+/* ─── Navbar Fix for White Text ───────────────── */
+.navbar-links a,
+.navbar-links button {
+  color: #fff !important;   /* White text */
+  text-decoration: none;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+.navbar-links a:hover,
+.navbar-links button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #f1f1f1;  /* Slightly lighter white on hover */
+}
+.page-home{
+  
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem; /* optional: make it bigger */
+  font-weight: 600;   /* optional: make it bold */
+}
+
